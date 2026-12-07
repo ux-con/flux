@@ -27,14 +27,16 @@
 </header>
 <main id="content">
 <section class="poster" aria-labelledby="name">
-  <img class="icon" src="img/icon-512.png" alt="" width="512" height="512">
+  <div class="mark" aria-hidden="true"><img src="img/icon-frame.png" alt="" width="512" height="512"></div>
   <h1 id="name" class="name">Flux<span class="dot">.</span></h1>
   <p class="tagline">Smoke that follows your cursor, for Mac.</p>
 </section>
 
 <section class="band ink" aria-labelledby="fire">
-  <figure class="shot">
-    <img src="img/smoke.jpg" alt="A bright plume of white smoke with rainbow edges trailing across a dark screen" width="970" height="330">
+  <figure class="demo">
+    <canvas id="flux-demo" role="img" aria-label="Live smoke in drifting colors that pours from your pointer, swirls and slowly fades" hidden></canvas>
+    <img class="still" src="img/smoke.jpg" alt="A bright plume of white smoke with rainbow edges trailing across a dark screen" width="970" height="330">
+    <figcaption>Smoke from Flux's own preview.</figcaption>
   </figure>
   <div class="split">
     <h2 id="fire">Smoke without<br>fire.</h2>
@@ -92,5 +94,6 @@
   <p>Flux's fluid simulation is based on <a href="https://github.com/PavelDoGreat/WebGL-Fluid-Simulation">WebGL Fluid Simulation</a> by Pavel Dobryakov, used under the MIT License. Mac and macOS are trademarks of Apple Inc.</p>
   <p class="links"><a href="support/">Support</a> <a href="privacy/">Privacy</a> <a href="terms/">Terms</a> <a href="https://meaningless.app/">Meaningless Software</a> <a href="#top">Back to top</a></p>
 </footer>
+<script src="demo.js" defer></script>
 </body>
 </html>
