@@ -4,67 +4,93 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Flux: Smoke That Follows Your Cursor</title>
-<meta name="description" content="Flux is a live fluid simulation on your Mac's desktop: colored smoke that follows your pointer, above or behind your windows.">
+<meta name="description" content="Flux is a live fluid simulation on your Mac's desktop: colored smoke that follows your pointer, above or behind your windows. By Meaningless Software.">
+<link rel="canonical" href="https://flux.meaningless.app/">
+<meta name="theme-color" content="#f5f3eb">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Archivo+Black&display=swap">
 <link rel="stylesheet" href="style.css">
 <link rel="icon" type="image/png" href="img/icon-64.png">
 <link rel="apple-touch-icon" href="img/icon-180.png">
 </head>
-<body>
-<main>
-<header>
-  <img class="mark" src="img/wordmark-dark.png" alt="Flux" width="192" height="85">
-  <div class="maker">MEANINGLESS SOFTWARE</div>
-  <div class="sub">Smoke that follows your cursor, for Mac</div>
-  <nav><a href="support/">Support</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></nav>
+<body id="top">
+<a class="skip" href="#content">Skip to content</a>
+<header class="site">
+  <a class="wordmark" href="https://meaningless.app/">Meaningless<br>Software</a>
+  <nav aria-label="Main">
+    <a href="./" aria-current="page">Flux</a>
+    <a href="support/">Support</a>
+    <a href="privacy/">Privacy</a>
+    <a href="terms/">Terms</a>
+  </nav>
 </header>
+<main id="content">
+<section class="poster" aria-labelledby="name">
+  <img class="icon" src="img/icon-512.png" alt="" width="512" height="512">
+  <h1 id="name" class="name">Flux<span class="dot">.</span></h1>
+  <p class="tagline">Smoke that follows your cursor, for Mac.</p>
+</section>
 
-<p>Flux runs a real fluid simulation across your whole desktop. Move the pointer and colored smoke pours from it, swirls, glows and slowly fades. It sits in the menu bar and stays out of your way: clicks pass straight through it to your apps.</p>
+<section class="band ink" aria-labelledby="fire">
+  <figure class="shot">
+    <img src="img/smoke.jpg" alt="A bright plume of white smoke with rainbow edges trailing across a dark screen" width="970" height="330">
+  </figure>
+  <div class="split">
+    <h2 id="fire">Smoke without<br>fire.</h2>
+    <p class="lede">Flux runs a real fluid simulation across your whole desktop. Move the pointer and colored smoke pours from it, swirls, glows and slowly fades.</p>
+  </div>
+</section>
 
-<img class="shot" src="img/settings.png" alt="Flux settings: a live pool of smoke above the Color, Flow, Light, Layers, Profiles and System keys" width="900" height="820">
+<section class="band" aria-labelledby="yours">
+  <h2 class="section-title" id="yours">Make it yours</h2>
+  <dl class="principles">
+    <div><dt>Color</dt><dd>Random hues, your own palette in order or shuffled, or one color.</dd></div>
+    <div><dt>Flow</dt><dd>Brush size and force, swirl, and how long the smoke lingers. Flare Damping leaves less behind when you move slowly and carefully.</dd></div>
+    <div><dt>Light</dt><dd>Brightness, opacity, glow and light rays.</dd></div>
+    <div><dt>Saved looks</dt><dd>Keep the looks you like, and send one to a friend as a <code>.fluxlook</code> file.</dd></div>
+  </dl>
+</section>
 
-<div class="card">
-  <p><strong>Make it yours, then forget it's running.</strong> Pick your colors, how the smoke moves and how much it glows. Flux rests completely when nothing is moving, and holds back on battery.</p>
-</div>
+<section class="band" aria-labelledby="way">
+  <h2 class="section-title" id="way">Stays out of your way</h2>
+  <dl class="principles">
+    <div><dt>Above or behind</dt><dd>Over your windows, behind them on the desktop, or woven between them window by window.</dd></div>
+    <div><dt>App rules</dt><dd>Show, move behind or hide the smoke for the apps you choose.</dd></div>
+    <div><dt>Clicks pass through</dt><dd>Flux lives in the menu bar. Your clicks go straight to your apps.</dd></div>
+    <div><dt>Screen shares</dt><dd>Stays out of screen shares, recordings and screenshots unless you let it in.</dd></div>
+    <div><dt>Click to Gather</dt><dd>Click anywhere and the smoke is drawn into the pointer and vanishes.</dd></div>
+    <div><dt>Every display</dt><dd>One simulation spanning all your displays, or one per display.</dd></div>
+  </dl>
+</section>
 
-<ul>
-  <li>Color: random hues, your own palette in order or shuffled, or one color</li>
-  <li>Flow: brush size and force, swirl, how long the smoke lingers, and Flare Damping so slow, careful moves leave less behind</li>
-  <li>Light: brightness, opacity, glow and light rays</li>
-  <li>Above your windows, behind them on the desktop, or woven between them window by window</li>
-  <li>App rules: show, move behind or hide the smoke for the apps you choose</li>
-  <li>Click to Gather: click anywhere and the smoke is drawn into the pointer and vanishes</li>
-  <li>Saved looks, and <code>.fluxlook</code> files to share a look with a friend</li>
-  <li>One simulation spanning all your displays, or one per display</li>
-  <li>Stays out of screen shares, recordings and screenshots unless you let it in</li>
-  <li>Battery Saver, and calmer smoke when Reduce Motion is on</li>
-</ul>
+<section class="band ink" aria-labelledby="rest">
+  <figure class="shot">
+    <img src="img/wisp.jpg" alt="A thin wisp of pale yellow smoke curling across a dark screen" width="850" height="320">
+  </figure>
+  <div class="split">
+    <h2 id="rest">Rests when<br>you do.</h2>
+    <p class="lede">When nothing moves, Flux stops drawing. Battery Saver eases off on battery, and the smoke moves more gently when Reduce Motion is on.</p>
+  </div>
+</section>
 
-<div class="shots">
-  <img class="shot" src="img/menu.png" alt="The Flux menu: power switch, live preview, quick toggles, opacity and saved looks" width="304" height="462">
-  <img class="shot" src="img/light.png" alt="Flux settings, Light › Bloom" width="900" height="820">
-</div>
-
-<h2>Requirements</h2>
-<ul>
-  <li>macOS 14 Sonoma or later</li>
-  <li>Apple silicon or Intel (one universal app)</li>
-  <li>Works with one display or several</li>
-</ul>
-
-<h2>Get Flux</h2>
-<ul>
-  <li>Mac App Store: coming soon</li>
-  <li><a href="https://burrow.meaningless.app/">Burrow</a>, with the whole Meaningless Software family: coming soon</li>
-  <li>Direct download: coming soon</li>
-  <li>Setapp: coming soon</li>
-</ul>
-
-<p class="dim">Runs entirely on your Mac. Collects no data.</p>
-
-<footer>
-  © 2026 Meaningless Industries, LLC. Flux is made by Meaningless Software, a division of Meaningless Industries, LLC.<br>
-  Flux's fluid simulation is based on <a href="https://github.com/PavelDoGreat/WebGL-Fluid-Simulation">WebGL Fluid Simulation</a> by Pavel Dobryakov, used under the MIT License. Mac and macOS are trademarks of Apple Inc.
-</footer>
+<section class="band" aria-labelledby="get">
+  <h2 class="section-title" id="get">Get Flux</h2>
+  <dl class="ledger">
+    <div><dt>Mac App Store</dt><dd class="status">Coming soon</dd></div>
+    <div><dt><a href="https://burrow.meaningless.app/">Burrow</a></dt><dd class="status">Coming soon</dd><dd class="what">With the whole Meaningless Software family.</dd></div>
+    <div><dt>Direct download</dt><dd class="status">Coming soon</dd></div>
+    <div><dt>Setapp</dt><dd class="status">Coming soon</dd></div>
+  </dl>
+  <h2 class="section-title">Requirements</h2>
+  <p>macOS 14 Sonoma or later, on Apple silicon or Intel (one universal app), with one display or several.</p>
+  <p>Runs entirely on your Mac. Collects no data. <a href="privacy/">Privacy Policy</a></p>
+</section>
 </main>
+<footer class="site">
+  <p>© 2026 Meaningless Industries, LLC. Flux is made by Meaningless Software, a division of Meaningless Industries, LLC.</p>
+  <p>Flux's fluid simulation is based on <a href="https://github.com/PavelDoGreat/WebGL-Fluid-Simulation">WebGL Fluid Simulation</a> by Pavel Dobryakov, used under the MIT License. Mac and macOS are trademarks of Apple Inc.</p>
+  <p class="links"><a href="support/">Support</a> <a href="privacy/">Privacy</a> <a href="terms/">Terms</a> <a href="https://meaningless.app/">Meaningless Software</a> <a href="#top">Back to top</a></p>
+</footer>
 </body>
 </html>
