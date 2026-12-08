@@ -128,6 +128,8 @@ footer.site { margin: 0 var(--margin); padding: 1.5rem 0 2.5rem; border-top: 1px
 footer.site p { margin: 0 0 .4rem; max-width: none; }
 footer.site .links a { margin-right: 1.25rem; font-weight: 600; }
 .band.ink + footer.site { border-top: 0; }
+/* Nobody (nobody.js) sits at the footer's bottom right from 48rem: keep the last line clear of him. */
+@media (min-width: 48rem) { footer.site p:last-of-type { padding-right: 4.85rem; } }
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto; } }
 
 /* The live demo: a small Flux on the page (demo.js), the band's one dominant element. Until
