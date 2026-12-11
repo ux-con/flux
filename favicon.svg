@@ -1,4 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <!-- The family mark, the hollow square ("Empty with possibility."), in Flux's own accent. -->
-  <rect x="9" y="9" width="46" height="46" fill="none" stroke="#a514e8" stroke-width="12"/>
+  <!-- The family mark, the hollow square ("Empty with possibility."), in Flux's icon colour (2026-12-11):
+       #0b7a83 in a light tab, the icon's dark-appearance #3cc6cf in a dark one. -->
+  <style>rect{stroke:#0b7a83}@media (prefers-color-scheme:dark){rect{stroke:#3cc6cf}}</style>
+  <rect x="9" y="9" width="46" height="46" fill="none" stroke-width="12"/>
 </svg>
