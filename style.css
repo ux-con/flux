@@ -1,4 +1,4 @@
-/* flux.meaningless.software: "Simply Bold", the Meaningless family style (Connor's guide, 2026-12-06).
+/* flux.meaningless.software: "Simply Bold", the Meaningless family style (the designer's guide, 2026-12-06).
    Tokens and patterns copied from meaningless.industries (industries-site/style.css): warm paper
    and near-black ink, reversed for a deliberate change of section; Archivo Black for large
    statements, Archivo for everything else; left-aligned on one common margin; one dominant
@@ -31,7 +31,7 @@ code { font: .92em var(--mono); overflow-wrap: anywhere; }
 /* Header: compact uppercase wordmark opposite plain navigation, one rule beneath. */
 header.site {
   display: flex; flex-wrap: wrap; gap: 1rem 2rem; align-items: center; justify-content: space-between;
-  /* Sticky (Connor, 2026-12-06): the header stays at the top while the page scrolls under it, on
+  /* Sticky (2026-12-06): the header stays at the top while the page scrolls under it, on
      every page of every site. Full width and always paper, so ink bands pass beneath it; the
      1px rule keeps to the margin. */
   position: sticky; top: 0; z-index: 20;
@@ -45,7 +45,7 @@ nav a:hover, nav a[aria-current="page"] { text-decoration: underline; }
 
 /* The poster: the family's closed square, a large gap, then the name. */
 .poster { padding: 0 var(--margin) clamp(3rem, 7vw, 6rem); }
-/* The square is the app's frame (Connor, 2026-12-06): Flux's artwork fills it edge to edge,
+/* The square is the app's frame (2026-12-06): Flux's artwork fills it edge to edge,
    instead of the rounded tile of a desktop icon. The parent's square stays empty. */
 .mark {
   display: grid; place-items: center;
@@ -121,7 +121,7 @@ p { margin: 0 0 1rem; max-width: var(--measure); }
 /* The short version, boxed by the family's heavy stroke. */
 .boxed { border: 4px solid; padding: clamp(1rem, 3vw, 1.75rem); margin: 0 0 1rem; max-width: calc(var(--measure) + 4rem); }
 .boxed p:last-child { margin-bottom: 0; }
-/* Something only Connor can fill in yet: visible, never hidden. */
+/* Something only the owner can fill in yet: visible, never hidden. */
 .boxed.draft { border-style: dashed; }
 
 footer.site { margin: 0 var(--margin); padding: 1.5rem 0 2.5rem; border-top: 1px solid; font-size: .95rem; }
@@ -146,7 +146,7 @@ footer.site .links a { margin-right: 1.25rem; font-weight: 600; }
   mask-composite: intersect;
 }
 
-/* No orphans (Connor, 2026-12-06): a word never sits alone on the last line of a paragraph, list
+/* No orphans (2026-12-06): a word never sits alone on the last line of a paragraph, list
    item, caption, cell or heading. text-wrap: pretty for running text, balance for headings;
    no-orphans.js binds the last two words in every browser; pretty alone still leaves some. */
 p, li, dd, dt, figcaption, blockquote, td, th, label, .lede, .statement, .note, .tagline, .motto { text-wrap: pretty; }
