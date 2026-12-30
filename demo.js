@@ -12,8 +12,8 @@ function fluxDemo(id, topo) {
   const canvas = document.getElementById(id);
   const figure = canvas && canvas.closest("figure");
   if (!canvas || !figure) return;
-  const still = matchMedia("(prefers-reduced-motion: reduce)");
-  const caption = figure.querySelector("figcaption");
+  const still = window.pageStill || matchMedia("(prefers-reduced-motion: reduce)");
+  const caption = figure.querySelector("figcaption span"), was = caption.textContent;
 
   const opts = { alpha: false, depth: false, stencil: false, antialias: false, preserveDrawingBuffer: false };
   let gl = canvas.getContext("webgl2", opts);
@@ -395,12 +395,13 @@ function fluxDemo(id, topo) {
   function fail() {
     failed = true;
     if (frame) cancelAnimationFrame(frame);
-    canvas.hidden = true; figure.classList.remove("live");
+    canvas.hidden = true; figure.classList.remove("live"); caption.textContent = was;
   }
   canvas.addEventListener("webglcontextlost", (e) => { e.preventDefault(); fail(); });
 
   function caption_() {
-    caption.textContent = topo
+    if (failed) return;
+    caption.textContent = still.held ? (topo ? "Topographic, paused." : "Smoke, paused.") : topo
       ? (still.matches ? "Topographic, from the same simulation, held still while your device asks for reduced motion." : "Try it: move through the lines, or drag a finger across them.")
       : still.matches ? "Smoke from the same simulation, held still while your device asks for reduced motion."
       : "Try it: move your pointer through the dark, or drag a finger across it.";
